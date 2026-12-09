@@ -1,0 +1,32 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          DM 'LOG;CLEAR;OUTPUT;CLEAR;ODSRESULT;CLEAR;';
+5          DATA AA;
+6          INPUT id CRIM ZN INDUS  RM AGE DIS  TAX  LSTAT MEDV;
+7          CARDS;
+93         ;
+94         RUN;
+NOTE: DATA WORK.AA
+
+NOTE: Processing inline DATALINES (85 lines)
+
+NOTE: The data set WORK.AA has 85 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+95
+96         DM 'LOG;CLEAR;OUTPUT;CLEAR;ODSRESULT;CLEAR;';
+97         PROC UNIVARIATE PLOT NORMAL data=aa; /*UNIVARITE單變量*//*PLOT畫出直方圖*//*NORMAL檢定是否常態*//*shapiro-wilk檢查殘差是否來自常態*/
+98              VAR MEDV CRIM ZN INDUS RM AGE DIS TAX  LSTAT ;    /*對RESID做單變量分析*/
+99         	 histogram MEDV CRIM ZN INDUS RM AGE DIS TAX LSTAT/ NORMAL;   /* /NORMAL 畫個smooth cruve*/
+100             /*qqplot X1;*/ /*畫QQplot*/ /*此qqplot非為回歸畫的*/
+101        RUN;
+NOTE: PROC UNIVARIATE
+102
+103        DM 'LOG;CLEAR;OUTPUT;CLEAR;ODSRESULT;CLEAR;';
+104        PROC CORR DATA=AA;/*相關性*/ /*pearson*/
+105        RUN;
+NOTE: PROC CORR data=WORK.AA
+

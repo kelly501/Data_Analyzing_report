@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_reg_stepwise",
+  "source_file": "boston.sas",
+  "source_blob_sha": "3aa2bdd1a3bacb0808661eaa54b066c6a830927d",
+  "source_commit": "b2b47607e989a63df8339fe27e8a306982c298b8",
+  "notes": "Transform chain then SELECTION=STEPWISE with SLE/SLS=0.15. Inline Boston housing rows sampled to 43 of 506 (every 12th row) so the run fits the anonymous tier; statements unchanged, comments converted from Big5 to UTF-8."
+}

@@ -1,0 +1,1023 @@
+                                                   The Jenner System             10:34 Wednesday, December 9, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  MEDV
+
+                                                        Moments
+
+                            N                          85    Sum Weights                 85
+                            Mean               22.6364706    Sum Observations        1924.1
+                            Std Deviation      9.72988581    Variance            94.6706779
+                            Skewness           1.33216425    Kurtosis            1.75963799
+                            Uncorrected SS       51507.17    Corrected SS        7952.33694
+                            Coeff Variation    42.9832282    Std Error Mean      1.05535429
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     22.63647     Std Deviation            9.72989
+                                 Median   21.40000     Variance                94.67068
+                                 Mode     50.00000     Range                   43.00000
+                                                       Interquartile Range      7.60000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.44917    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.868256    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.204036    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.658178    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  3.734741    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        50.0
+                                                99%             50.0
+                                                95%             46.7
+                                                90%             36.4
+                                                75% Q3          24.3
+                                                50% Median      21.4
+                                                25% Q1          16.7
+                                                10%             12.7
+                                                5%              10.8
+                                                1%               7.0
+                                                0% Min           7.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              7.0        70      46.7        39
+                                              8.4        74      50.0        28
+                                              8.8        65      50.0        32
+                                             10.2        72      50.0        35
+                                             10.8        75      50.0        63
+
+
+
+
+      Fitted Normal Distribution for MEDV
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        22.63647
+Std Dev     Sigma     9.729886
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.20403585   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.65817815   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    3.73474093   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      7.00000      0.00137
+     5.0     10.80000      6.63223
+    10.0     12.70000     10.16712
+    25.0     16.70000     16.07376
+    50.0     21.40000     22.63647
+    75.0     24.30000     29.19918
+    90.0     36.40000     35.10582
+    95.0     46.70000     38.64071
+    99.0     50.00000     45.27157
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  CRIM
+
+                                                        Moments
+
+                            N                          85    Sum Weights                 85
+                            Mean               3.15342118    Sum Observations      268.0408
+                            Std Deviation      6.65800897    Variance            44.3290835
+                            Skewness           3.93567903    Kurtosis            20.4048709
+                            Uncorrected SS     4568.88855    Corrected SS        3723.64301
+                            Coeff Variation    211.136052    Std Error Mean      0.72216247
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     3.153421     Std Deviation            6.65801
+                                 Median   0.253870     Variance                44.32908
+                                 Mode           .      Range                   45.73978
+                                                       Interquartile Range      3.61496
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.366637    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.522444    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.318221    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  2.675477    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  13.412753    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max    45.74610
+                                                99%         45.74610
+                                                95%         13.67810
+                                                90%          9.59571
+                                                75% Q3       3.69695
+                                                50% Median   0.25387
+                                                25% Q1       0.08199
+                                                10%          0.04379
+                                                5%           0.02498
+                                                1%           0.00632
+                                                0% Min       0.00632
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          0.00632         1   13.6781        74
+                                          0.01360        10   15.5757        79
+                                          0.01501        59   20.0849        65
+                                          0.02009        35   23.6482        64
+                                          0.02498        58   45.7461        70
+
+
+
+
+      Fitted Normal Distribution for CRIM
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        3.153421
+Std Dev     Sigma     6.658009
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D        0.3182211   Pr > D        <0.010
+Cramer-von Mises    W-Sq    2.67547681   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    13.4127535   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.00632    -12.33542
+     5.0      0.02498     -7.79803
+    10.0      0.04379     -5.37916
+    25.0      0.08199     -1.33734
+    50.0      0.25387      3.15342
+    75.0      3.69695      7.64418
+    90.0      9.59571     11.68600
+    95.0     13.67810     14.10487
+    99.0     45.74610     18.64227
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  ZN
+
+                                                        Moments
+
+                            N                          85    Sum Weights                 85
+                            Mean               11.2058824    Sum Observations         952.5
+                            Std Deviation      23.5726201    Variance            555.668417
+                            Skewness           2.25516305    Kurtosis            4.08437018
+                            Uncorrected SS       57349.75    Corrected SS        46676.1471
+                            Coeff Variation    210.359339    Std Error Mean      2.55680963
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     11.20588     Std Deviation           23.57262
+                                 Median    0.00000     Variance               555.66842
+                                 Mode      0.00000     Range                   95.00000
+                                                       Interquartile Range     12.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   4.38276    Pr > |t|    <.0001
+                                    Sign           M        11    Pr >= |M|   <.0001
+                                    Signed Rank    S     126.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.542886    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.423917    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  3.384952    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  17.230983    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        95.0
+                                                99%             95.0
+                                                95%             80.0
+                                                90%             45.0
+                                                75% Q3          12.5
+                                                50% Median       0.0
+                                                25% Q1           0.0
+                                                10%              0.0
+                                                5%               0.0
+                                                1%               0.0
+                                                0% Min           0.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        85        80        12
+                                                0        84        80        34
+                                                0        83        80        59
+                                                0        82        80        60
+                                                0        81        95        35
+
+
+
+
+      Fitted Normal Distribution for ZN
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        11.20588
+Std Dev     Sigma     23.57262
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.42391734   Pr > D        <0.010
+Cramer-von Mises    W-Sq    3.38495206   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    17.2309834   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.00000    -43.63223
+     5.0      0.00000    -27.56763
+    10.0      0.00000    -19.00365
+    25.0      0.00000     -4.69361
+    50.0      0.00000     11.20588
+    75.0     12.50000     27.10537
+    90.0     45.00000     41.41541
+    95.0     80.00000     49.97939
+    99.0     95.00000     66.04400
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  INDUS
+
+                                                        Moments
+
+                            N                          85    Sum Weights                 85
+                            Mean               11.0930588    Sum Observations        942.91
+                            Std Deviation      7.11459818    Variance            50.6175072
+                            Skewness           0.34113226    Kurtosis            -1.2016454
+                            Uncorrected SS     14711.6267    Corrected SS         4251.8706
+                            Coeff Variation     64.135585    Std Error Mean      0.77168652
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     11.09306     Std Deviation            7.11460
+                                 Median    8.56000     Variance                50.61751
+                                 Mode     18.10000     Range                   26.22000
+                                                       Interquartile Range     13.17000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.37508    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.894390    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.214126    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.636306    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  3.741232    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       27.74
+                                                99%            27.74
+                                                95%            21.89
+                                                90%            19.58
+                                                75% Q3         18.10
+                                                50% Median      8.56
+                                                25% Q1          4.93
+                                                10%             2.46
+                                                5%              2.18
+                                                1%              1.52
+                                                0% Min          1.52
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             1.52        34     21.89        23
+                                             1.89        58     21.89        24
+                                             1.91        60     25.65        21
+                                             2.01        59     25.65        22
+                                             2.18        52     27.74        83
+
+
+
+
+      Fitted Normal Distribution for INDUS
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        11.09306
+Std Dev     Sigma     7.114598
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.21412617   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.63630632   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq     3.7412322   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      1.52000     -5.45797
+     5.0      2.18000     -0.60941
+    10.0      2.46000      1.97533
+    25.0      4.93000      6.29434
+    50.0      8.56000     11.09306
+    75.0     18.10000     15.89178
+    90.0     19.58000     20.21078
+    95.0     21.89000     22.79553
+    99.0     27.74000     27.64409
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  RM
+
+                                                        Moments
+
+                            N                          85    Sum Weights                 85
+                            Mean               6.26128235    Sum Observations       532.209
+                            Std Deviation      0.70528688    Variance            0.49742959
+                            Skewness           0.28635855    Kurtosis            0.71207628
+                            Uncorrected SS     3374.09491    Corrected SS        41.7840852
+                            Coeff Variation    11.2642561    Std Error Mean       0.0764991
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.261282     Std Deviation            0.70529
+                                 Median   6.163000     Variance                 0.49743
+                                 Mode     5.713000     Range                    3.66600
+                                                       Interquartile Range      0.67100
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  81.84779    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.958785    Pr < W       0.0083
+                              Kolmogorov-Smirnov    D     0.137631    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.262931    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  1.488861    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       8.034
+                                                99%            8.034
+                                                95%            7.686
+                                                90%            7.274
+                                                75% Q3         6.540
+                                                50% Median     6.163
+                                                25% Q1         5.869
+                                                10%            5.613
+                                                5%             5.272
+                                                1%             4.368
+                                                0% Min         4.368
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                            4.368        65     7.686        39
+                                            4.519        70     7.765        31
+                                            4.903        25     7.802        28
+                                            4.963        62     7.831        32
+                                            5.272        27     8.034        35
+
+
+
+
+      Fitted Normal Distribution for RM
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        6.261282
+Std Dev     Sigma     0.705287
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.13763062   Pr > D        <0.010
+Cramer-von Mises    W-Sq     0.2629312   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    1.48886081   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      4.36800      4.62054
+     5.0      5.27200      5.10119
+    10.0      5.61300      5.35742
+    25.0      5.86900      5.78557
+    50.0      6.16300      6.26128
+    75.0      6.54000      6.73699
+    90.0      7.27400      7.16514
+    95.0      7.68600      7.42138
+    99.0      8.03400      7.90202
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  AGE
+
+                                                        Moments
+
+                            N                          85    Sum Weights                 85
+                            Mean               69.1035294    Sum Observations        5873.8
+                            Std Deviation      26.3544767    Variance             694.55844
+                            Skewness           -0.6189914    Kurtosis            -0.6618883
+                            Uncorrected SS      464243.22    Corrected SS        58342.9089
+                            Coeff Variation    38.1376709    Std Error Mean      2.85854434
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      69.1035     Std Deviation           26.35448
+                                 Median    71.0000     Variance               694.55844
+                                 Mode     100.0000     Range                   93.40000
+                                                       Interquartile Range     46.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  24.17438    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.909065    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.150380    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.372294    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  2.416358    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       100.0
+                                                99%            100.0
+                                                95%             98.2
+                                                90%             97.8
+                                                75% Q3          94.0
+                                                50% Median      71.0
+                                                25% Q1          48.0
+                                                10%             31.9
+                                                5%              21.9
+                                                1%               6.6
+                                                0% Min           6.6
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              6.6         8      98.2        28
+                                              6.8        43     100.0        44
+                                              7.8        13     100.0        68
+                                             17.0        39     100.0        70
+                                             21.9        60     100.0        71
+
+
+
+
+      Fitted Normal Distribution for AGE
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        69.10353
+Std Dev     Sigma     26.35448
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.15037967   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.37229369   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    2.41635804   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      6.60000      7.79385
+     5.0     21.90000     25.75427
+    10.0     31.90000     35.32891
+    25.0     48.00000     51.32771
+    50.0     71.00000     69.10353
+    75.0     94.00000     86.87935
+    90.0     97.80000    102.87815
+    95.0     98.20000    112.45279
+    99.0    100.00000    130.41321
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  DIS
+
+                                                        Moments
+
+                            N                          85    Sum Weights                 85
+                            Mean               3.76838941    Sum Observations      320.3131
+                            Std Deviation      2.09644793    Variance            4.39509392
+                            Skewness           1.00982027    Kurtosis            0.40550527
+                            Uncorrected SS     1576.25238    Corrected SS        369.187889
+                            Coeff Variation    55.6324652    Std Error Mean       0.2273917
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     3.768389     Std Deviation            2.09645
+                                 Median   3.112100     Variance                 4.39509
+                                 Mode           .      Range                    9.45610
+                                                       Interquartile Range      3.11190
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  16.57224    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.899664    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.142259    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.470707    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  2.761208    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     10.5857
+                                                99%          10.5857
+                                                95%           7.8278
+                                                90%           7.2254
+                                                75% Q3        5.2119
+                                                50% Median    3.1121
+                                                25% Q1        2.1000
+                                                10%           1.6686
+                                                5%            1.4547
+                                                1%            1.1296
+                                                0% Min        1.1296
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                           1.1296        63    7.8278        51
+                                           1.3459        25    8.0555        42
+                                           1.3861        64    8.3440        59
+                                           1.4395        65    8.9067        43
+                                           1.4547        69   10.5857        60
+
+
+
+
+      Fitted Normal Distribution for DIS
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        3.768389
+Std Dev     Sigma     2.096448
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.14225915   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.47070688   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    2.76120845   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      1.12960     -1.10868
+     5.0      1.45470      0.32004
+    10.0      1.66860      1.08168
+    25.0      2.10000      2.35436
+    50.0      3.11210      3.76839
+    75.0      5.21190      5.18242
+    90.0      7.22540      6.45510
+    95.0      7.82780      7.21674
+    99.0     10.58570      8.64546
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  TAX
+
+                                                        Moments
+
+                            N                          85    Sum Weights                 85
+                            Mean                    408.2    Sum Observations         34697
+                            Std Deviation      170.426412    Variance            29045.1619
+                            Skewness           0.65423346    Kurtosis            -1.1489617
+                            Uncorrected SS       16603109    Corrected SS         2439793.6
+                            Coeff Variation    41.7507134    Std Error Mean      18.4853398
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     408.2000     Std Deviation          170.42641
+                                 Median   330.0000     Variance                   29045
+                                 Mode     666.0000     Range                  523.00000
+                                                       Interquartile Range    386.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  22.08236    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.823351    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.205407    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.954155    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  6.231591    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max         711
+                                                99%              711
+                                                95%              666
+                                                90%              666
+                                                75% Q3           666
+                                                50% Median       330
+                                                25% Q1           280
+                                                10%              224
+                                                5%               216
+                                                1%               188
+                                                0% Min           188
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              188        22       666        79
+                                              188        21       666        80
+                                              193        32       666        81
+                                              193        31       666        82
+                                              216        48       711        83
+
+
+
+
+      Fitted Normal Distribution for TAX
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu           408.2
+Std Dev     Sigma     170.4264
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.20540729   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.95415477   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    6.23159065   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0    188.00000     11.72888
+     5.0    216.00000    127.87350
+    10.0    224.00000    189.78976
+    25.0    280.00000    293.24913
+    50.0    330.00000    408.20000
+    75.0    666.00000    523.15087
+    90.0    666.00000    626.61024
+    95.0    666.00000    688.52650
+    99.0    711.00000    804.67112
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  LSTAT
+
+                                                        Moments
+
+                            N                          85    Sum Weights                 85
+                            Mean               12.9112941    Sum Observations       1097.46
+                            Std Deviation      7.32650647    Variance            53.6776971
+                            Skewness           1.20251292    Kurtosis            1.44750922
+                            Uncorrected SS     18678.5554    Corrected SS        4508.92656
+                            Coeff Variation    56.7449429    Std Error Mean       0.7946712
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     12.91129     Std Deviation            7.32651
+                                 Median   11.38000     Variance                53.67770
+                                 Mode      7.79000     Range                   35.06000
+                                                       Interquartile Range      7.66000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  16.24734    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.910736    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.117908    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.347927    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  2.152617    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       36.98
+                                                99%            36.98
+                                                95%            29.29
+                                                90%            23.69
+                                                75% Q3         15.71
+                                                50% Median     11.38
+                                                25% Q1          8.05
+                                                10%             5.52
+                                                5%              3.53
+                                                1%              1.92
+                                                0% Min          1.92
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             1.92        28     29.29        25
+                                             2.87        33     30.63        65
+                                             2.88        35     30.81         9
+                                             3.01        48     34.02        74
+                                             3.53        43     36.98        70
+
+
+
+
+      Fitted Normal Distribution for LSTAT
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        12.91129
+Std Dev     Sigma     7.326506
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D        0.1179085   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.34792731   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    2.15261711   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      1.92000     -4.13271
+     5.0      3.53000      0.86026
+    10.0      5.52000      3.52200
+    25.0      8.05000      7.96964
+    50.0     11.38000     12.91129
+    75.0     15.71000     17.85295
+    90.0     23.69000     22.30059
+    95.0     29.29000     24.96232
+    99.0     36.98000     29.95530
+
+
+                                                   The Jenner System             10:34 Wednesday, December 9, 2026     2
+
+                                                   The CORR Procedure
+
+         10  Variables:  id       CRIM     ZN       INDUS    RM       AGE      DIS      TAX      LSTAT    MEDV
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     id              85   253.00000   148.08781       21505     1.00000   505.00000
+                     CRIM            85     3.15342     6.65801   268.04080     0.00632    45.74610
+                     ZN              85    11.20588    23.57262   952.50000     0.00000    95.00000
+                     INDUS           85    11.09306     7.11460   942.91000     1.52000    27.74000
+                     RM              85     6.26128     0.70529   532.20900     4.36800     8.03400
+                     AGE             85    69.10353    26.35448        5874     6.60000   100.00000
+                     DIS             85     3.76839     2.09645   320.31310     1.12960    10.58570
+                     TAX             85   408.20000   170.42641       34697   188.00000   711.00000
+                     LSTAT           85    12.91129     7.32651        1097     1.92000    36.98000
+                     MEDV            85    22.63647     9.72989        1924     7.00000    50.00000
+
+
+                                       Pearson Correlation Coefficients, N = 85
+                                              Prob > |r| under H0: Rho=0
+
+                  id          CRIM            ZN         INDUS            RM           AGE           DIS           TAX
+
+ id          1.00000       0.47091      -0.10934       0.39051      -0.03186       0.22990      -0.27095       0.66109
+                            <.0001        0.3192        0.0002        0.7723        0.0343        0.0121        <.0001
+
+ CRIM        0.47091       1.00000      -0.22173       0.44911      -0.39142       0.37419      -0.40276       0.65055
+              <.0001                      0.0414        <.0001        0.0002        0.0004        0.0001        <.0001
+
+ ZN         -0.10934      -0.22173       1.00000      -0.51468       0.29109      -0.49726       0.67830      -0.26982
+              0.3192        0.0414                      <.0001        0.0069        <.0001        <.0001        0.0125
+
+ INDUS       0.39051       0.44911      -0.51468       1.00000      -0.43916       0.60150      -0.67579       0.66623
+              0.0002        <.0001        <.0001                      <.0001        <.0001        <.0001        <.0001
+
+ RM         -0.03186      -0.39142       0.29109      -0.43916       1.00000      -0.25708       0.17237      -0.35553
+              0.7723        0.0002        0.0069        <.0001                      0.0175        0.1147        0.0008
+
+ AGE         0.22990       0.37419      -0.49726       0.60150      -0.25708       1.00000      -0.77471       0.45600
+              0.0343        0.0004        <.0001        <.0001        0.0175                      <.0001        <.0001
+
+ DIS        -0.27095      -0.40276       0.67830      -0.67579       0.17237      -0.77471       1.00000      -0.45557
+              0.0121        0.0001        <.0001        <.0001        0.1147        <.0001                      <.0001
+
+ TAX         0.66109       0.65055      -0.26982       0.66623      -0.35553       0.45600      -0.45557       1.00000
+              <.0001        <.0001        0.0125        <.0001        0.0008        <.0001        <.0001
+
+ LSTAT       0.18261       0.63284      -0.34501       0.56028      -0.70279       0.57904      -0.43248       0.47789
+              0.0944        <.0001        0.0012        <.0001        <.0001        <.0001        <.0001        <.0001
+
+ MEDV       -0.16648      -0.38802       0.28091      -0.41281       0.76672      -0.34024       0.16338      -0.43632
+              0.1278        0.0002        0.0092        <.0001        <.0001        0.0014        0.1352        <.0001
+
+
+                                                         LSTAT          MEDV
+
+                                           id          0.18261      -0.16648
+                                                        0.0944        0.1278
+
+                                           CRIM        0.63284      -0.38802
+                                                        <.0001        0.0002
+
+                                           ZN         -0.34501       0.28091
+                                                        0.0012        0.0092
+
+                                           INDUS       0.56028      -0.41281
+                                                        <.0001        <.0001
+
+                                           RM         -0.70279       0.76672
+                                                        <.0001        <.0001
+
+                                           AGE         0.57904      -0.34024
+                                                        <.0001        0.0014
+
+                                           DIS        -0.43248       0.16338
+                                                        <.0001        0.1352
+
+                                           TAX         0.47789      -0.43632
+                                                        <.0001        <.0001
+
+                                           LSTAT       1.00000      -0.72349
+                                                                      <.0001
+
+                                           MEDV       -0.72349       1.00000
+                                                        <.0001
