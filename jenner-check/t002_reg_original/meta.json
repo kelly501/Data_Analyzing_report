@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_reg_original",
+  "source_file": "boston.sas",
+  "source_blob_sha": "3aa2bdd1a3bacb0808661eaa54b066c6a830927d",
+  "source_commit": "b2b47607e989a63df8339fe27e8a306982c298b8",
+  "notes": "Original 8-predictor PROC REG with collinearity and influence diagnostics, then the OUTPUT OUT= fit and residual normality check. Inline Boston housing rows sampled to 85 of 506 (every 6th row) so the run fits the anonymous tier; statements unchanged, comments converted from Big5 to UTF-8."
+}

@@ -1,0 +1,46 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          DM 'LOG;CLEAR;OUTPUT;CLEAR;ODSRESULT;CLEAR;';
+5          DATA AA;
+6          INPUT id CRIM ZN INDUS  RM AGE DIS  TAX  LSTAT MEDV;
+7          CARDS;
+93         ;
+94         RUN;
+NOTE: DATA WORK.AA
+
+NOTE: Processing inline DATALINES (85 lines)
+
+NOTE: The data set WORK.AA has 85 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+95
+96         DM 'LOG;CLEAR;OUTPUT;CLEAR;ODSRESULT;CLEAR;';
+97         PROC REG DATA=AA ;   /*原始迴歸*//*共線性、離群值*/
+98         MODEL MEDV = CRIM ZN INDUS RM AGE DIS TAX LSTAT   /
+99         	TOL VIF COLLIN R INFLUENCE covb corrb partial  DW;
+100        RUN;
+101        QUIT;
+NOTE: PROC REG data=WORK.AA
+
+102
+103        DM 'LOG;CLEAR;OUTPUT;CLEAR;ODSRESULT;CLEAR;';
+104        PROC REG DATA=AA ;   /*原始迴歸估計式*/
+105        MODEL MEDV = CRIM ZN INDUS RM AGE DIS TAX LSTAT   /;
+106        OUTPUT OUT=REG0
+107                      P=PREDICT0
+108                      R=RESIDUAL0
+109        			  STUDENT=STDRESID0;
+110        RUN;
+111        QUIT;
+NOTE: PROC REG data=WORK.AA
+
+NOTE: The data set WORK.REG0 has 85 observations and 13 variables.
+112
+113        DM 'LOG;CLEAR;OUTPUT;CLEAR;ODSRESULT;CLEAR;';
+114        PROC UNIVARIATE PLOT NORMAL data=REG0; /*原始回歸 RESIDUAL常態分析*/
+115        	 histogram RESIDUAL0/ NORMAL;
+116        RUN;
+NOTE: PROC UNIVARIATE

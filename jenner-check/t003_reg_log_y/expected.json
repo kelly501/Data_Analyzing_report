@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-09T10:34:55.621901Z",
+  "_captured_run_id": "r_4ae61de6ad2246f9b17178475366b500",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.AA has 43 observations and 10 variables.",
+    "NOTE: The data set WORK.REG0 has 43 observations and 13 variables.",
+    "NOTE: There were 43 observations read from the data set WORK.REG0.",
+    "NOTE: The data set WORK.REG1 has 43 observations and 14 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reg_x_transform",
+  "source_file": "boston.sas",
+  "source_blob_sha": "3aa2bdd1a3bacb0808661eaa54b066c6a830927d",
+  "source_commit": "b2b47607e989a63df8339fe27e8a306982c298b8",
+  "notes": "Log-Y fit followed by the AGE**2 and LOG(DIS) predictor transforms and refit. Inline Boston housing rows sampled to 22 of 506 (every 24th row) so the run fits the anonymous tier; statements unchanged, comments converted from Big5 to UTF-8."
+}
